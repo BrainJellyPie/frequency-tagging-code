@@ -1,0 +1,6 @@
+data/
+results/
+packages/
+__pycache__/
+src/_training.*
+.DS_Store
